@@ -298,6 +298,10 @@ function Pricing() {
               </li>
               <li className="flex items-start gap-3 text-muted-foreground">
                 <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span className="text-foreground font-medium">Miễn phí fix lỗi IPA</span>
+              </li>
+              <li className="flex items-start gap-3 text-muted-foreground">
+                <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                 <span>Bảo hành vĩnh viễn</span>
               </li>
               <li className="flex items-start gap-3 text-muted-foreground">
